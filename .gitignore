@@ -1,0 +1,9 @@
+# Editor / IDE settings
+.vscode/
+
+# MATLAB autosave and temporary files
+*.asv
+*.m~
+*.mex*
+*.slxc
+*.autosave
